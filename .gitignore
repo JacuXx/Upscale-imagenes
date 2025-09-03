@@ -2,6 +2,61 @@
 # .gitignore para Aplicación de Upscale de Imágenes
 # ========================================
 
+# ===== .NET / C# =====
+# Archivos compilados
+bin/
+obj/
+*.dll
+*.exe
+*.pdb
+
+# Archivos de usuario de Visual Studio
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Archivos de Visual Studio Code
+.vscode/
+*.code-workspace
+
+# Archivos de ReSharper
+_ReSharper*/
+*.[Rr]e[Ss]harper
+*.DotSettings.user
+
+# Archivos de JetBrains
+.idea/
+
+# Archivos de pruebas
+TestResults/
+*.trx
+*.coverage
+*.coveragexml
+
+# Archivos de NuGet
+*.nupkg
+*.snupkg
+packages/
+!packages/build/
+
+# Archivos de MSBuild
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# Modelos de IA descargados
+Models/
+*.onnx
+
+# Imágenes de prueba
+TestImages/
+Samples/
+
+# Archivos de configuración local
+appsettings.Development.json
+appsettings.local.json
+
 # ===== NODE.JS =====
 # Logs
 logs
