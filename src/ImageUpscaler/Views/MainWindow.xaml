@@ -398,7 +398,7 @@
                                Style="{StaticResource MaterialDesignCaptionTextBlock}"
                                Margin="0,0,16,0"/>
                     
-                    <materialDesign:PackIcon Kind="Algorithm" Width="16" Height="16" VerticalAlignment="Center" Margin="0,0,4,0"/>
+                    <materialDesign:PackIcon Kind="Calculator" Width="16" Height="16" VerticalAlignment="Center" Margin="0,0,4,0"/>
                     <TextBlock Text="{Binding SelectedAlgorithm}" 
                                VerticalAlignment="Center"
                                Style="{StaticResource MaterialDesignCaptionTextBlock}"/>
