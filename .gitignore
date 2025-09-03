@@ -17,8 +17,12 @@ obj/
 *.sln.docstates
 
 # Archivos de Visual Studio Code
-.vscode/
+# .vscode/  # Comentado para incluir configuración del proyecto
 *.code-workspace
+
+# Configuraciones locales de VS Code que sí queremos ignorar
+.vscode/settings.local.json
+.vscode/launch.local.json
 
 # Archivos de ReSharper
 _ReSharper*/
@@ -49,13 +53,35 @@ artifacts/
 Models/
 *.onnx
 
-# Imágenes de prueba
+# Imágenes de prueba y ejemplos (no subir imágenes grandes)
 TestImages/
 Samples/
+*.jpg
+*.jpeg
+*.png
+*.bmp
+*.tiff
+*.webp
+!docs/**/*.png  # Permitir imágenes en documentación
+!README_assets/**/*  # Permitir assets del README
 
 # Archivos de configuración local
 appsettings.Development.json
 appsettings.local.json
+appsettings.*.local.json
+
+# Archivos de logs
+*.log
+logs/
+
+# Archivos temporales específicos del proyecto
+temp/
+tmp/
+*.tmp.json
+
+# Archivos de publicación
+publish/
+releases/
 
 # ===== NODE.JS =====
 # Logs
